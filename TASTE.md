@@ -132,6 +132,7 @@ Who the list was for matters. Lists for other people say nothing about Kai's own
 | 2026-11-15 | Recommend iconic 80s to 2000s films | Kai's 12-year-old brother and mom | 18 family classics (BTTF, E.T., Goonies, Toy Story, ...) | "These are great." Not Kai's own taste. |
 | 2026-11-15 | Recommend adventure movies for tonight | Kai | 12 picks: Stand by Me, Castle in the Sky, Princess Mononoke, Into the Wild, Walter Mitty, Hunt for the Wilderpeople, Life of Pi, 127 Hours, Mad Max: Fury Road, The Motorcycle Diaries, Raiders, Interstellar | Seen 7 of 12. Good picks: Stand by Me, Into the Wild. Unseen: Life of Pi, 127 Hours, Motorcycle Diaries. Seen and love: Raiders, Interstellar, Miyazaki. Seen, no verdict: Walter Mitty, Wilderpeople. Fury Road disliked. The 5 unseen went into the `adventure` list. (Inference: Kai has seen most of the obvious adventure canon, so go deeper next time.) |
 | 2026-11-15 | Recommend iconic 80s to 2000s films | adults in their 20s | 18 iconic picks (Breakfast Club, Pulp Fiction, Matrix, Dark Knight, Eternal Sunshine, ...) | No reaction recorded. Kai has seen Eternal Sunshine and Ferris Bueller (both loved), and likely the Tarantino and Nolan films. |
+| 2026-12-25 | Project chat (one-off pitch) | Kai | The Carter (2009), Lil Wayne documentary, pitched as raw and not uplifting with heavy drug use | "I think I would love it." Not seen yet. Went into the `music` list. |
 
 ## Open questions (ask Kai, then move the answers above)
 
@@ -147,3 +148,4 @@ Who the list was for matters. Lists for other people say nothing about Kai's own
 - 2026-11-16: created from the 2026-11-15 recommendation threads.
 - 2026-11-16: added Kai's questionnaire answers (favourites, reasons, comedy, era, directors, shows).
 - 2026-11-16: adventure-recs reactions: Raiders, Interstellar, Castle in the Sky, Mononoke to Loves; Fury Road to Dislikes; new `adventure` list.
+- 2026-12-25: logged Kai's reaction to The Carter pitch.
